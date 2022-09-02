@@ -42,7 +42,7 @@ Set each value appropriately according to your target device. Also, you can add 
         "ssh", "user@192.168.0.100", "rm -rf \"/tmp/${appName}\""
       ],
       "runDebug": [
-        "ssh", "user@192.168.0.100", "/tmp/${appName}/${appName}"
+        "ssh", "user@192.168.0.100", "/tmp/${appName}/${appName} -b ."
       ],
       "forwardPort": [
         "ssh", "-o", "ExitOnForwardFailure=yes",
