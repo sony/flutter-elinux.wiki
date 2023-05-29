@@ -23,3 +23,7 @@ Create a [launch.json file](https://code.visualstudio.com/docs/editor/debugging#
   ]
 }
 ```
+
+### Start debugging
+
+![image](https://github.com/sony/flutter-elinux/assets/62131389/618e883a-2143-4ca9-90f9-b462ed93dcaa)
