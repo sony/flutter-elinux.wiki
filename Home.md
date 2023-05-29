@@ -25,4 +25,4 @@ This tool is released in conjunction with the [stable channel of the official Fl
 See: [Support status](https://github.com/sony/flutter-elinux/wiki/Support-status)
 
 ## 6. Others
-- How to debug flutter-elinux tool
+- [How to debug flutter-elinux tool](https://github.com/sony/flutter-elinux/wiki/Debugging-flutter-elinux-tool)
