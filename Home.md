@@ -24,9 +24,5 @@ This tool is released in conjunction with the [stable channel of the official Fl
 ## 5. Support status
 See: [Support status](https://github.com/sony/flutter-elinux/wiki/Support-status)
 
-## 6. Design document
-### Tools
-To Be Added
-
-### Embedded Linux embedding for Flutter (Flutter Engine)
-See: https://github.com/sony/flutter-embedded-linux/wiki
+## 6. Others
+- How to debug flutter-elinux tool
