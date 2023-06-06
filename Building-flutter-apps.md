@@ -80,6 +80,8 @@ First, install Docker by following [Install Docker Engine on Ubuntu](https://doc
 S sudo apt install qemu-user-static
 ```
 
+Note that you have to choose a docker image/OS version that matches your target machine. Here, we will use Ubuntu 18.04 as an example.
+
 ```Shell
 $ sudo docker run -it arm64v8/ubuntu:18.04
 ```
