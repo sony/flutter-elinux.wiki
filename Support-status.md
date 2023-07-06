@@ -23,6 +23,9 @@ Note
  - i.MX 8M platforms don't support applications using EGL on GBM, which means the DRM-GBM backend won't work on them.
 
 ## Tested Wayland compositors
+
+There are some known issues with Weston version 9. Therefore, we recommend using other compositors such as Sway.
+
 |||||||||||
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 [Weston](https://gitlab.freedesktop.org/wayland/weston) | :heavy_check_mark: | [Sway](https://swaywm.org/) | :heavy_check_mark: | [Wayfire](https://wayfire.org/) | :heavy_check_mark: | [Gnome](https://www.gnome.org/) | :heavy_check_mark: | [Phosh](https://source.puri.sm/Librem5/phosh) | :heavy_check_mark: |
