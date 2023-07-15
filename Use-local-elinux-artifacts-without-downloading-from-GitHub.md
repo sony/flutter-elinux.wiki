@@ -1,3 +1,5 @@
+Normally, this setting is not necessary!
+
 ## Use local artifact server
 
 If you need to use your own artifact server instead of GitHub (pre-built images in [flutter-embedded-linux](https://github.com/sony/flutter-embedded-linux/releases) repo), please use `ELINUX_ENGINE_BASE_URL` env.
