@@ -1,11 +1,11 @@
 Welcome to the flutter-elinux wiki! User documentation including quick start guides can be found here.
 
 ## 💻 Contents
-## 1. Setting up flutter-elinux
+## Setting up flutter-elinux
 - [flutter-elinux install](https://github.com/sony/flutter-elinux/wiki/flutter-elinux-install)
 - [Use local elinux artifacts](https://github.com/sony/flutter-elinux/wiki/Use-local-elinux-artifacts-without-downloading-from-GitHub)
 
-## 2. Flutter app development
+## Flutter app development
 - [Creating flutter projects](https://github.com/sony/flutter-elinux/wiki/Creating-flutter-projects)
 - [Building flutter apps](https://github.com/sony/flutter-elinux/wiki/Building-flutter-apps)
 - [Running flutter apps](https://github.com/sony/flutter-elinux/wiki/Running-flutter-apps)
@@ -16,14 +16,14 @@ Welcome to the flutter-elinux wiki! User documentation including quick start gui
   - [Debugging with DevTools](https://github.com/sony/flutter-elinux/wiki/Debugging-with-DevTools)
 - [Other commands](https://github.com/sony/flutter-elinux/wiki/Other-commands)
 
-## 3. Plugins
+## Plugins
 Flutter plugins like VideoPlayer for eLinux are put and developing in [flutter-elinux-plugins](https://github.com/sony/flutter-elinux-plugins).
 
-## 4. Release policy
+## Release policy
 This tool is released in conjunction with the [stable channel of the official Flutter](https://flutter.dev/docs/development/tools/sdk/releases?tab=linux).
 
-## 5. Support status
+## Support status
 See: [Support status](https://github.com/sony/flutter-elinux/wiki/Support-status)
 
-## 6. Others
+## Others
 - [How to debug flutter-elinux tool](https://github.com/sony/flutter-elinux/wiki/Debugging-flutter-elinux-tool)
