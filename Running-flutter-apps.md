@@ -17,17 +17,17 @@ You can Dart profiler in this mode.
 $ flutter-elinux run -d elinux-wayland --profile
 ```
 
+### Release mode
+```Shell
+$ flutter-elinux run -d elinux-wayland --release
+```
+
 ### Pass custom run options of the embedder
 
 You can use `FLUTTER_ELINUX_CUSTOM_RUN_ARGS` env if you want to run a flutter app with your specific options such as screen-size (--width). See also https://github.com/sony/flutter-embedded-linux/wiki/How-to-run-Flutter-apps#command-options for the options of the embedder.
 
 ```
 $ FLUTTER_ELINUX_CUSTOM_RUN_ARGS="--width=640 --height=480" flutter-elinux run -d elinux-wayland
-```
-
-### Release mode
-```Shell
-$ flutter-elinux run -d elinux-wayland --release
 ```
 
 ## Use X11 Flutter runner
