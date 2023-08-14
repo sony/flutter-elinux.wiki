@@ -1,8 +1,8 @@
-## 1. Self-building
+## Self-building
 Use `--target-backend-type` option to select display backends. Default is Wayland.
 
 ### Note:
-- We do **not** expect to use `x11` in embedded products, it is just for **debugging** on Linux desktops.
+- We do **not** expect to use `x11` in embedded products, it is just for **debugging** and development on Linux desktop PCs.
 - In general, few devices support `EGLStream` (NVIDIA only?). Check it is supported or not before using it on your target devices.
   - See also: [Tested devices](https://github.com/sony/flutter-embedded-linux#tested-devices)
 - `gbm` and `eglstream` will basically work but they are still development phase (have some issues).
@@ -23,7 +23,7 @@ Use `--target-backend-type` option to select display backends. Default is Waylan
 |           | gbm          | `flutter-elinux build elinux --profile --target-backend-type=gbm` |
 |           | eglstream    | `flutter-elinux build elinux --profile --target-backend-type=eglstream` |
 
-## 2. Build artifacts
+## Build artifacts
 The artifacts will be put in your project under `./build/<target_arch>/<build_mode>/bundle`. Alongside your executable binary in the bundle directory there are two directories:
 - `lib/` contains the required .so library files
 - `data/` contains the application’s data assets, such as fonts or images
@@ -46,7 +46,7 @@ See the following links.
 - libflutter_elinux_wayland.so: [Building Embedded Linux embedding for Flutter](https://github.com/sony/flutter-embedded-linux/wiki/Building-Embedded-Linux-embedding-for-Flutter)
 
 
-## 3. Cross-building from x64 to arm64
+## Cross-building from x64 to arm64
 Cross-building requires knowledge (Not easy, you might get build errors). You need to prepare your sysroot which is for cross-building for your target device by using `--target-sysroot`. Also, you can use the following options.
 
 |build command options|description|default|
