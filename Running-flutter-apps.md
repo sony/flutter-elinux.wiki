@@ -13,6 +13,14 @@ $ flutter-elinux run -d elinux-wayland
 ### Profile mode
 You can Dart profiler in this mode.
 
+### Pass custom run options of the embedder
+
+You can use `FLUTTER_ELINUX_CUSTOM_RUN_ARGS` env if you want to run a flutter app with your specific options such as screen-size (--width).
+
+```
+$ FLUTTER_ELINUX_CUSTOM_RUN_ARGS="--width=640 --height=480" flutter-elinux run -d elinux-wayland
+```
+
 ```Shell
 $ flutter-elinux run -d elinux-wayland --profile
 ```
