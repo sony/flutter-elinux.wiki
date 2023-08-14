@@ -20,7 +20,8 @@ Set each value appropriately according to your target device. Also, you can add 
 | forwardPort | The command to be invoked to forward a specific device port to a port on the host device. The host port is available via ${hostPort} and the device port via `${devicePort}`. On success, the command should stay running for the duration of the forwarding. The command will be terminated using SIGTERM when the forwarding should be stopped. When using ssh, make sure ssh quits when the forwarding fails since thats not the default behaviour. | array | - |
 | forwardPortSuccessRegex | A regular expression to be used to classify a successful port forwarding. As soon as any line of stdout or stderr of the forward port command matches this regex, the port forwarding is considered successful. The regex syntax is the standard dart syntax. This value needs to be present & non-null when \"forwardPort\" specified. | array | - |
 
-`~/.flutter_custom_devices.json` example:
+### `~/.flutter_custom_devices.json` example:
+
 ```Json
 {
   "custom-devices": [
