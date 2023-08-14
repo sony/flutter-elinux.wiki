@@ -2,10 +2,7 @@ Normally, this setting is not necessary!
 
 ## Use alternative server for elinux engine artifacts
 
-If you need to use your own artifact server instead of GitHub (pre-built images in [flutter-embedded-linux](https://github.com/sony/flutter-embedded-linux/releases) repo), please use `ELINUX_ENGINE_BASE_URL` env.
-
-The default URL is `https://github.com/sony/flutter-embedded-linux/releases`, but you can override it by using this environment var.
-
+If you need to use your own artifact server instead of GitHub (pre-built images in [flutter-embedded-linux](https://github.com/sony/flutter-embedded-linux/releases) repo), please use `ELINUX_ENGINE_BASE_URL` env. The default URL is `https://github.com/sony/flutter-embedded-linux/releases`, but you can override it by using this environment var.
 
 ## Use local artifact files on Host PC
 
