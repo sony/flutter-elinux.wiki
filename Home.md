@@ -1,11 +1,11 @@
 Welcome to the flutter-elinux wiki! User documentation including quick start guides can be found here.
 
 ## 💻 Contents
-### Setting up flutter-elinux
+### flutter-elinux setup
 - [flutter-elinux install](https://github.com/sony/flutter-elinux/wiki/flutter-elinux-install)
 - [Use local elinux artifacts](https://github.com/sony/flutter-elinux/wiki/Use-local-elinux-artifacts-without-downloading-from-GitHub)
 
-### Flutter app development
+### App development
 - [Creating flutter projects](https://github.com/sony/flutter-elinux/wiki/Creating-flutter-projects)
 - [Building flutter apps](https://github.com/sony/flutter-elinux/wiki/Building-flutter-apps)
 - [Running flutter apps](https://github.com/sony/flutter-elinux/wiki/Running-flutter-apps)
