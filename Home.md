@@ -19,7 +19,7 @@ Welcome to the flutter-elinux wiki! User documentation including quick start gui
 ### Platform integration
 - [Flutter plugins for elinux](https://github.com/sony/flutter-elinux-plugins)
 
-### Release policy
+### Release policy/cycle
 This tool is released in conjunction with the [stable channel of the official Flutter](https://flutter.dev/docs/development/tools/sdk/releases?tab=linux).
 
 ### Support status
