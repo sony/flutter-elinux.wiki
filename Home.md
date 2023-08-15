@@ -16,8 +16,8 @@ Welcome to the flutter-elinux wiki! User documentation including quick start gui
 - [Debugging with VSCode](https://github.com/sony/flutter-elinux/wiki/Debugging-with-VSCode)
 - [Debugging with DevTools](https://github.com/sony/flutter-elinux/wiki/Debugging-with-DevTools)
 
-### Plugins
-Flutter plugins like VideoPlayer for eLinux are put and developing in [flutter-elinux-plugins](https://github.com/sony/flutter-elinux-plugins).
+### Platform integration
+- [Flutter plugins for elinux](https://github.com/sony/flutter-elinux-plugins).
 
 ### Release policy
 This tool is released in conjunction with the [stable channel of the official Flutter](https://flutter.dev/docs/development/tools/sdk/releases?tab=linux).
