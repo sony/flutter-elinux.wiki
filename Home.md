@@ -17,7 +17,7 @@ Welcome to the flutter-elinux wiki! User documentation including quick start gui
 - [Debugging with DevTools](https://github.com/sony/flutter-elinux/wiki/Debugging-with-DevTools)
 
 ### Platform integration
-- [Flutter plugins for elinux](https://github.com/sony/flutter-elinux-plugins).
+- [Flutter plugins for elinux](https://github.com/sony/flutter-elinux-plugins)
 
 ### Release policy
 This tool is released in conjunction with the [stable channel of the official Flutter](https://flutter.dev/docs/development/tools/sdk/releases?tab=linux).
