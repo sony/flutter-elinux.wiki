@@ -1,6 +1,6 @@
 In embedded development, we usually install software to remote target devices. In that case, the `custom-devices` feature helps you develop your flutter apps. This feature is the extension to official custom-devices. Special thanks to [ardera](https://github.com/ardera). See also: [Using custom embedders with the Flutter CLI](https://github.com/flutter/flutter/wiki/Using-custom-embedders-with-the-Flutter-CLI)
 
-## 1. Create `~/.flutter_custom_devices.json`
+## Create `~/.flutter_custom_devices.json`
 
 Set each value appropriately according to your target device. Also, you can add multi devices to the JSON file.
 
@@ -55,8 +55,8 @@ Set each value appropriately according to your target device. Also, you can add 
 }
 ```
 
-## 2. Device discovery
-Make sure that the devices found by the `ping` command are listed.
+## Device discovery
+Ensure that the devices found by the `ping` command are listed.
 
 ```Shell
 $ flutter-elinux devices
@@ -67,7 +67,8 @@ eLinux (desktop) • elinux-x11     • flutter-tester • Ubuntu 20.04.2 LTS 5.
 eLinux (mobile)  • raspberry-pi4  • flutter-tester • Rasberry Pi 4
 ```
 
-## 3. Build your flutter apps for target devices
+## Build flutter apps for target devices
+
 Build for the target device. See also: [Cross-building from x64 to arm64](https://github.com/sony/flutter-elinux/wiki/Building-flutter-apps#cross-building-from-x64-to-arm64)
 
 ```Shell
@@ -76,7 +77,8 @@ flutter-elinux build elinux --target-arch=arm64 --target-sysroot=/opt/arm64-sysr
     --debug
 ```
 
-## 4. Run your flutter apps on your target device
+## Run flutter apps on the target device
+
 ```Shell
 $ flutter-elinux run -d raspberry-pi4
 Launching lib/main.dart on eLinux in debug mode...
@@ -107,14 +109,42 @@ The Flutter DevTools debugger and profiler on eLinux is available at:
 http://127.0.0.1:9100?uri=http://127.0.0.1:43237/xd6sW5hdEoE=/
 ```
 
-## 5. Other commands
+## Integration test on target device
 
-### Install your flutter app bundle to the target device
-```Shell
-$ flutter-elinux install -d raspberry-pi4
+You need to run `flutter-elinux test` command first to generate .
+
+See also the followings:
+- [UI integration tests not run on a remote device](https://github.com/sony/flutter-elinux/issues/89)
+- [An introduction to integration testing](https://docs.flutter.dev/cookbook/testing/integration/introduction)
+
+#### Generate integration bundle
+
+```
+$ flutter-elinux test integration_test
+$ mv build/elinux/<arch>/debug/bundle/data ./integration_test_bundle_data
+
+# You might need to cross-building if needed
+$ flutter-elinux build elinux --debug
+
+# Replace assets in bundle/data
+$ rm -rf build/elinux/<arch>/debug/bundle/data
+$ cp -rf integration_test_bundle_data build/elinux/<arch>/debug/bundle/data
 ```
 
-### Uninstall your flutter app bundle to the target device
+#### Run the integration test
+
+```
+flutter-elinux test integration_test -d raspberry-pi4 --verbose
+```
+
+## Other commands
+
+- Install:
 ```Shell
-$ flutter-elinux uninstall -d raspberry-pi4
+flutter-elinux install -d raspberry-pi4
+```
+
+- Uninstall:
+```Shell
+flutter-elinux uninstall -d raspberry-pi4
 ```
