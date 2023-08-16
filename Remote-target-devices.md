@@ -17,6 +17,7 @@ Set each value appropriately according to your target device. Also, you can add 
 | install | The command to be invoked to install the app on the device. The path to the directory / file to be installed (copied over) to the device is available via the `${localPath}` string interpolation and the name of the app to be installed via the `${appName}` string interpolation. | string | - |
 | uninstall | The command to be invoked to remove the app from the device. Invoked before every invocation of the app install command. The name of the app to be removed is available via the `${appName}` string interpolation. | string | - |
 | runDebug | The command to be invoked to run the app in debug mode. The name of the app to be started is available via the `${appName}` string interpolation. Make sure the flutter cmdline output is available via this commands stdout/stderr since the SDK needs the \"Observatory is now listening on ...\" message to function. If the forwardPort command is not specified, the observatory URL will be connected to as-is, without any port forwarding. In that case you need to make sure it is reachable from your host device, possibly via the \"--observatory-host=<ip>\" engine flag. | array | - |
+| stopApp | The command to be invoked to stop the app from remote PC. The name of the app to be started is available via the `${appName}` string interpolation.  | array | - |
 | forwardPort | The command to be invoked to forward a specific device port to a port on the host device. The host port is available via ${hostPort} and the device port via `${devicePort}`. On success, the command should stay running for the duration of the forwarding. The command will be terminated using SIGTERM when the forwarding should be stopped. When using ssh, make sure ssh quits when the forwarding fails since thats not the default behaviour. | array | - |
 | forwardPortSuccessRegex | A regular expression to be used to classify a successful port forwarding. As soon as any line of stdout or stderr of the forward port command matches this regex, the port forwarding is considered successful. The regex syntax is the standard dart syntax. This value needs to be present & non-null when \"forwardPort\" specified. | array | - |
 
@@ -44,6 +45,10 @@ Set each value appropriately according to your target device. Also, you can add 
       ],
       "runDebug": [
         "ssh", "user@192.168.0.100", "/tmp/${appName}/${appName} -b ."
+      ],
+      "stopApp": [
+        "ssh", "user@192.168.0.100",
+        "ps aux | grep \"/tmp/${appName}\" | grep -v grep | awk '{print $2}' | xargs kill"
       ],
       "forwardPort": [
         "ssh", "-o", "ExitOnForwardFailure=yes",
