@@ -22,10 +22,8 @@ Welcome to the flutter-elinux wiki! User documentation including quick start gui
 ### Release policy/cycle
 This tool is released in conjunction with the [stable channel of the official Flutter](https://flutter.dev/docs/development/tools/sdk/releases?tab=linux).
 
-### Support status
-See: [Support status](https://github.com/sony/flutter-elinux/wiki/Support-status)
-
 ### Others
 - [flutter-elinux users](https://github.com/sony/flutter-elinux/wiki/flutter%E2%80%90elinux-users)
+- [Support status](https://github.com/sony/flutter-elinux/wiki/Support-status)
 - [How to debug flutter-elinux tool](https://github.com/sony/flutter-elinux/wiki/Debugging-flutter-elinux-tool)
 - [Other commands](https://github.com/sony/flutter-elinux/wiki/Other-commands)
