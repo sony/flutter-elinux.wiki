@@ -8,6 +8,19 @@ Platform views allow you to embed native views in a Flutter app, so you can appl
 
 Platform views for eLinux (Dart code side) is designed to be compatible with Android's.
 
+### Add flutter_elinux to `pubspec.yaml` 
+
+Please replace the flutter_elinux's path in pubspec.yaml with the path to your flutter project.
+
+```
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_elinux: 
+    # You need to correctly replace the path below with the path of your flutter-elinux directory.
+    path: /home/hidenori/work/flutter/flutter-elinux/packages/flutter_elinux
+```
+
 ### Example
 
 See [packages/flutter_elinux/examples/platform_views/native_texture_view](https://github.com/sony/flutter-elinux/tree/main/packages/flutter_elinux/examples/platform_views/native_texture_view)
