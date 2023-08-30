@@ -7,19 +7,19 @@ Note: you need to install a Wayland compositor such as Weston and launch it befo
 You can Dart debugger and profiler in this mode.
 
 ```Shell
-$ flutter-elinux run -d elinux-wayland
+flutter-elinux run -d elinux-wayland
 ```
 
 ### Profile mode
 You can Dart profiler in this mode.
 
 ```Shell
-$ flutter-elinux run -d elinux-wayland --profile
+flutter-elinux run -d elinux-wayland --profile
 ```
 
 ### Release mode
 ```Shell
-$ flutter-elinux run -d elinux-wayland --release
+flutter-elinux run -d elinux-wayland --release
 ```
 
 ### Pass custom run options of the embedder
@@ -27,25 +27,26 @@ $ flutter-elinux run -d elinux-wayland --release
 You can use `FLUTTER_ELINUX_CUSTOM_RUN_ARGS` env if you want to run a flutter app with your specific options such as screen-size (--width). See also https://github.com/sony/flutter-embedded-linux/wiki/How-to-run-Flutter-apps#command-options for the options of the embedder.
 
 ```
-$ FLUTTER_ELINUX_CUSTOM_RUN_ARGS="--width=640 --height=480" flutter-elinux run -d elinux-wayland
+FLUTTER_ELINUX_CUSTOM_RUN_ARGS="--width=640 --height=480" flutter-elinux run -d elinux-wayland
 ```
 
 ## Use X11 Flutter runner
 ```Shell
-$ flutter-elinux run -d elinux-x11
+flutter-elinux run -d elinux-x11
 ```
 
 ## Use custom-devices
 You can install, uninstall, debug, and so on to remote arm64 devices such as Raspberry Pi4 from host desktops. See [Remote target devices](https://github.com/sony/flutter-elinux/wiki/Remote-target-devices)
 
 ## Run without the flutter-elinux command
-The executable binary can be found in your project under `./build/<target_arch>/<build_mode>/bundle`.
+The executable binary can be found in your project under `./build/<target_arch>/<build_mode>/bundle`. See [Command options](https://github.com/sony/flutter-embedded-linux/wiki/How-to-run-Flutter-apps#command-options) for the details.
 
 ```Shell
 # Checks command options
-$ ./build/<target_arch>/<build_mode>/bundle/<your_app_name> --help
+./build/<target_arch>/<build_mode>/bundle/<your_app_name> --help
+
 # Run your flutter app
-$ ./build/<target_arch>/<build_mode>/bundle/<your_app_name>
+./build/<target_arch>/<build_mode>/bundle/<your_app_name>
 ```
 
 See also:
