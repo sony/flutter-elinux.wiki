@@ -1,10 +1,11 @@
-Normally, this setting is not necessary!
+Normally, this setting is unnecessary, but if you’re in China, please read this page.
 
-## Use alternative server for elinux engine artifacts
+## How to use alternative server to download elinux engine artifacts
 
 If you need to use your own artifact server instead of GitHub (pre-built images in [flutter-embedded-linux](https://github.com/sony/flutter-embedded-linux/releases) repo), please use `ELINUX_ENGINE_BASE_URL` env. The default URL is `https://github.com/sony/flutter-embedded-linux/releases`, but you can override it by using this environment var.
 
-## Use local artifact files on Host PC
+
+## How to Use local artifact files on Host PC
 
 This is basically for developer in China. If you have a network connection issue when you download the artifacts, please try the following alternative way. See also https://github.com/sony/flutter-elinux/issues/191.
 
@@ -26,4 +27,4 @@ Downlaod the corresponding version artifacts from https://github.com/sony/flutte
 export ELINUX_ENGINE_BASE_LOCAL_DIRECTORY=<path_to_directory_of_downloaded_artifacts>
 ```
 
-### Run flutter commands
+#### Run flutter commands
