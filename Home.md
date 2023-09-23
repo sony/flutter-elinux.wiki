@@ -28,3 +28,4 @@ This tool is released in conjunction with the [stable channel of the official Fl
 - [Support status](https://github.com/sony/flutter-elinux/wiki/Support-status)
 - [How to debug flutter-elinux tool](https://github.com/sony/flutter-elinux/wiki/Debugging-flutter-elinux-tool)
 - [Other commands](https://github.com/sony/flutter-elinux/wiki/Other-commands)
+- [Quickstart ‐ Raspberry Pi 4 Model B](https://github.com/sony/flutter-elinux/wiki/Quickstart-%E2%80%90-Raspberry-Pi-4-Model-B)
