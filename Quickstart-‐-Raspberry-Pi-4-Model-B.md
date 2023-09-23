@@ -6,7 +6,7 @@ This is a quickstart to get a hello world application (the default flutter count
 - HEADLESS Raspbian 64bit (bullseye release 11)
 - HDMI display
 
-## Quickstart
+## Quickstart for DRM backend
 Use [Raspberry Pi Imager](https://www.raspberrypi.com/software/) tool to set up SD card.
 
 ```
