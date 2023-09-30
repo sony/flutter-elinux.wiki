@@ -2,6 +2,10 @@
 Install the VS Code extension to Flutter:
 https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter
 
+## Prepare `launch.json`
+
+<path_to_flutter_project>/`.vscode/launch.json` can be created by flutter-elinux tool automatically. So, you can basically skip the following steps.
+
 ### Getting the Observatory port
 You will find the following message in the console when you run Flutter apps. You need to attach a debugger to this port when you want to debug it. **Note that the URI changes every time after launching**.
 
