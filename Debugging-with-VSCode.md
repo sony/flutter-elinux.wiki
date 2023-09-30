@@ -43,6 +43,7 @@ Create a [launch.json file](https://code.visualstudio.com/docs/editor/debugging#
 }
 ```
 
-### Flutter attach debugger
+## Flutter attach debugger
+
 Click `Run and Debug`
 ![Screenshot from 2021-07-30 16-57-33](https://user-images.githubusercontent.com/62131389/127621220-995ad1bc-4d28-4b9f-975f-be5513259374.png)
