@@ -1,4 +1,4 @@
-Normally, this setting is unnecessary, but if you’re in China, please read this page.
+Normally, this setting is unnecessary, but if you’re in China, please read this page. See also [Using Flutter in China](https://docs.flutter.dev/community/china)
 
 ## How to use alternative server to download elinux engine artifacts
 
